@@ -112,6 +112,22 @@ Este flujo permite observar de manera clara cómo las solicitudes pasan entre la
 - Enviar una solicitud de información desde el formulario de contacto
 - Guardar las solicitudes de contacto en un archivo JSON local
 
+## 📸 Capturas de pantalla
+
+Las capturas del sistema funcionando se encuentran en la carpeta `capturas/` y pueden consultarse en el repositorio:
+
+### Inicio
+
+![Inicio](capturas/inicio.png)
+
+### Detalle del destino
+
+![Detalle](capturas/detalle.png)
+
+### Formulario de contacto
+
+![Contacto](capturas/contacto.png)
+
 ## 🧪 Verificación rápida
 
 Puedes comprobar que la aplicación funciona correctamente ejecutando:
